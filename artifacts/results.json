@@ -1,0 +1,79 @@
+{
+  "model": "openai/clip-vit-base-patch32",
+  "device": "cpu",
+  "images_indexed": 3670,
+  "embed_images_per_second": 33.8,
+  "split": {
+    "train": 2576,
+    "val": 547,
+    "test": 547
+  },
+  "test_accuracy": {
+    "zero_shot_single_prompt": 0.9177,
+    "zero_shot_prompt_ensemble": 0.9378,
+    "linear_probe_logreg": 0.9616,
+    "linear_probe_C": 1
+  },
+  "text_to_image_precision": {
+    "daisy": {
+      "P@10": 1.0,
+      "P@50": 1.0
+    },
+    "dandelion": {
+      "P@10": 1.0,
+      "P@50": 1.0
+    },
+    "roses": {
+      "P@10": 0.9,
+      "P@50": 0.92
+    },
+    "sunflowers": {
+      "P@10": 1.0,
+      "P@50": 0.92
+    },
+    "tulips": {
+      "P@10": 0.9,
+      "P@50": 0.92
+    }
+  },
+  "mean_text_to_image_P@10": 0.96,
+  "mean_text_to_image_P@50": 0.952,
+  "image_to_image_P@10": 0.867,
+  "free_text_top5_labels": {
+    "a yellow flower in a field": [
+      "dandelion",
+      "dandelion",
+      "dandelion",
+      "dandelion",
+      "dandelion"
+    ],
+    "red flowers in a vase": [
+      "tulips",
+      "tulips",
+      "roses",
+      "roses",
+      "tulips"
+    ],
+    "white petals with a yellow centre": [
+      "daisy",
+      "roses",
+      "daisy",
+      "daisy",
+      "daisy"
+    ],
+    "a fluffy seed head blowing in the wind": [
+      "dandelion",
+      "dandelion",
+      "dandelion",
+      "dandelion",
+      "dandelion"
+    ],
+    "pink flowers in a garden": [
+      "daisy",
+      "tulips",
+      "daisy",
+      "tulips",
+      "tulips"
+    ]
+  }
+}

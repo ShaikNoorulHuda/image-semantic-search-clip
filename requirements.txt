@@ -1,7 +1,10 @@
-tensorflow
-opencv-python
-scikit-learn
-matplotlib
+torch
+transformers>=4.40
 numpy
 pillow
-jupyter
+scikit-learn
+fastapi
+uvicorn
+python-multipart
+pytest
+httpx
